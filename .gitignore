@@ -8,6 +8,8 @@ wheels/
 
 # Data files
 .DS_Store
+project definition/
+data/
 
 # Virtual environments
 .venv
